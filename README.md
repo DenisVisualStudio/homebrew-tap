@@ -3,7 +3,9 @@
 Apps by [myyccccc](https://github.com/myyccccc).
 
 ```bash
-brew install --cask myyccccc/tap/spaceglance
+brew tap myyccccc/tap
+brew trust myyccccc/tap   # newer Homebrew asks you to trust third-party taps
+brew install --cask spaceglance
 ```
 
 | Cask | App |

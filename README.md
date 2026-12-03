@@ -1,13 +1,13 @@
 # Homebrew Tap
 
-Apps by [myyccccc](https://github.com/myyccccc).
+Apps by [Denis Chen](https://github.com/DenisVisualStudio).
 
 ```bash
-brew tap myyccccc/tap
-brew trust myyccccc/tap   # newer Homebrew asks you to trust third-party taps
+brew tap DenisVisualStudio/tap
+brew trust DenisVisualStudio/tap   # newer Homebrew asks you to trust third-party taps
 brew install --cask spaceglance
 ```
 
 | Cask | App |
 | --- | --- |
-| `spaceglance` | [SpaceGlance](https://github.com/myyccccc/SpaceGlance) — disk space in the menu bar and desktop widgets |
+| `spaceglance` | [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) — disk space in the menu bar and desktop widgets |

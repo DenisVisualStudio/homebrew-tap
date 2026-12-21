@@ -1,6 +1,6 @@
 cask "istatebar" do
-  version "1.57,103"
-  sha256 "96779e1f6ea1b1d96cd9d1ebd3ce80b6db2a7b485ac81ca25fcb6417be3203c9"
+  version "1.58,104"
+  sha256 "e9567239574d1b903592a26e97728080633e0c2406032adca645bf0a1a785ff9"
 
   url "https://github.com/DenisVisualStudio/iStateBar/releases/download/v#{version.csv.first}/iStateBar-#{version.csv.first}-#{version.csv.second}.dmg"
   name "iStateBar"
